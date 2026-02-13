@@ -1,0 +1,35 @@
+#root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;   
+    justify-content: flex-start;
+    align-items: center;      
+    background: #6668d6;
+}
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;      
+    gap: 20px;
+    padding: 20px;
+}
+
+.dashboard > * {
+    flex: 1 1 260px;    
+}
+.stat-cards {
+    display: flex;
+    gap: 15px;
+}
+.card{
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    border: 1px solid rgba(94, 82, 64, 0.12);
+    transition: all 250ms;
+}
+
+.main-card {
+    margin-bottom: 30px;
+}
